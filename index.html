@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="日本地図を旅の色で塗っていく、写真と日記の旅行記録アプリ">
+  <meta name="theme-color" content="#FFF7E8">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="たびいろ帖">
+  <title>たびいろ帖 | 旅の記録を、色とスタンプで。</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="stage">
+    <div class="phone" aria-label="たびいろ帖アプリ">
+      <div class="status-bar" aria-hidden="true">
+        <span id="statusTime">9:41</span>
+        <span class="status-icons"><i></i><i></i><i></i><b></b></span>
+      </div>
+      <main id="app" class="app" tabindex="-1"></main>
+      <nav class="bottom-nav" aria-label="メインナビゲーション">
+        <button type="button" data-nav="map"><span class="nav-icon">⌖</span>地図</button>
+        <button type="button" data-nav="record"><span class="nav-icon">▣</span>記録</button>
+        <button type="button" data-nav="share"><span class="nav-icon">◎</span>共有</button>
+        <button type="button" data-nav="my"><span class="nav-icon">○</span>マイ</button>
+      </nav>
+      <div class="home-bar" aria-hidden="true"></div>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+      <div id="stampOverlay" class="stamp-overlay" aria-hidden="true"></div>
+    </div>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/emblems.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
